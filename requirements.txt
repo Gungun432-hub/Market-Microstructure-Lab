@@ -1,0 +1,9 @@
+# Phase 1 -- matching engine (core)
+sortedcontainers>=2.4
+pytest>=7.0
+
+# Phase 2 (data + ML) and Phase 3 (strategy + dashboard) add, when built:
+#   pandas numpy pyarrow requests        # data loading / features
+#   scikit-learn xgboost                 # models
+#   matplotlib                           # charts
+#   streamlit plotly                     # replay dashboard
